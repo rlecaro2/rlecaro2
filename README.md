@@ -6,7 +6,7 @@ I have worked with:
  - Typescript / Javascript all around
  - 3js / webGL
  - React / Redux
- - Golang
+ - Golang / Rust
 
 <!--
 **rlecaro2/rlecaro2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
